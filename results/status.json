@@ -1,0 +1,17 @@
+{
+  "model": "tinnel-jev-27b",
+  "edition": "0.3",
+  "complete": true,
+  "completed": 140178,
+  "scoreable": 140178,
+  "counts": {
+    "ok": 140178
+  },
+  "errors": 0,
+  "unsupported": 0,
+  "abstained": 0,
+  "decision_index": 73.79,
+  "raw_index": 80.21,
+  "breadth_skill": 73.32,
+  "generated_utc": "2026-12-05T03:55:23.476367+00:00"
+}

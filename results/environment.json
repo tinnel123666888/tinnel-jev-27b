@@ -1,0 +1,25 @@
+{
+  "display_name": "tinnel-jev-27b",
+  "model_repo": "tinnel123/tinnel-jev-27b",
+  "model_manifest_sha256": "a46b770a37d429a21d93acab57eb0a1f925f3e72f8e587f6b37aaf4ff9f7c1c0",
+  "format_id": "d3-code-readout-v1",
+  "attention_mode": "noncausal_full_attention",
+  "temperature": 1.02,
+  "permutation_average": false,
+  "truncation": "none",
+  "max_options_per_question": 255,
+  "hardware": {
+    "accelerator": "Ascend 910B (64GB)",
+    "precision": "BF16 backbone, FP32 readout"
+  },
+  "evaluation": {
+    "kit_repo": "https://github.com/apolinario/decision-index",
+    "kit_commit": "25c6ec7b6b5f44a216c63c3a700de3a9c6d6699d",
+    "scorer_edition": "0.3",
+    "suite_edition": "release-v3",
+    "rows_sha256": "b2b56d6fb636837ca469e689087bdbf373dda8de7638aa2da6793e6eda0792d5",
+    "added_sha256": "7429f3c9cdddb772c1cfc42bb2a45e8516b0032152b746e6929f1c8b52f4ce89",
+    "gsm8k_sha256": "759334894858a37d6bd7bd07298eac8e55da236e31dad327ccd06a9979f4738a"
+  },
+  "generated_utc": "2026-12-05T03:55:23.471083+00:00"
+}

@@ -1,0 +1,10 @@
+# Runtime dependencies for tinnel-jev-27b (d3-code-readout-v1)
+torch>=2.6
+transformers>=4.51
+accelerate>=1.6
+safetensors>=0.5
+huggingface_hub>=0.30
+einops>=0.8
+pillow>=10
+# Optional GPU kernels for faster Gated DeltaNet inference on CUDA:
+# flash-linear-attention>=0.2
